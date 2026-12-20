@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Mail — Svalbard Dawn Run</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud" aria-hidden="true">
+  <div class="panel" id="hud-left">
+    <div class="lbl">ALTITUDE</div><div class="val" id="h-alt">0 m</div>
+    <div class="lbl">AIRSPEED</div><div class="val" id="h-spd">0 kt</div>
+    <div class="lbl">HEADING</div><div class="val" id="h-hdg">000°</div>
+  </div>
+
+  <div class="panel" id="hud-right">
+    <div class="lbl">SCORE</div><div class="val gold" id="h-score">0</div>
+    <div class="lbl">LEG</div><div class="val" id="h-leg">1 / 5</div>
+    <div class="lbl">DAWN IN</div><div class="val" id="h-clock">4:00</div>
+  </div>
+
+  <div id="hud-compass"><div id="compass-strip"></div><div id="compass-needle">▼</div></div>
+  <div id="hud-objective"></div>
+  <div id="hud-banner"></div>
+  <div id="hud-warning"></div>
+
+  <div class="panel" id="hud-systems">
+    <div class="row"><span>FUEL</span><span id="h-fuel-num">100</span></div>
+    <div class="bar"><div class="fill" id="h-fuel"></div></div>
+    <div class="row"><span>HULL</span><span id="h-hull-num">100</span></div>
+    <div class="bar"><div class="fill hull" id="h-hull"></div></div>
+    <div class="row"><span>THROTTLE</span><span id="h-thr-num">62%</span></div>
+    <div class="bar"><div class="fill thr" id="h-thr"></div></div>
+  </div>
+
+  <div class="panel" id="hud-cargo">
+    <div class="lbl">MAIL PODS</div>
+    <div id="h-pods">▣ ▣ ▣</div>
+    <div class="lbl">WIND</div>
+    <div id="h-wind">CALM</div>
+  </div>
+
+  <div id="hud-route"></div>
+  <div id="hud-keys">←→ bank &nbsp; ↑↓ pitch &nbsp; SHIFT/CTRL throttle &nbsp; SPACE drop pod &nbsp; drag mouse to steer</div>
+</div>
+
+<div id="screen"></div>
+<div id="status" role="status"></div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
